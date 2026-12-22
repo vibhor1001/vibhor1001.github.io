@@ -261,6 +261,7 @@
     .pf-calc__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
     .pf-calc__field label{display:block;font-weight:600;font-size:.92rem;margin-bottom:.25rem;color:var(--pf-ink)}
     .pf-calc__hint{display:block;font-weight:400;color:var(--pf-muted);font-size:.82rem}
+    .pf-calc__hint--inline{display:inline;font-size:.82rem}
     .pf-calc__input{position:relative;display:flex;align-items:center}
     .pf-calc__input span{position:absolute;color:var(--pf-muted);font-size:.95rem;pointer-events:none}
     .pf-calc__input span.pre{left:12px}.pf-calc__input span.post{right:12px}
@@ -299,7 +300,7 @@
         <div class="pf-calc__error" id="pf-rate-err" aria-live="polite"></div>
       </div>
       <div class="pf-calc__field">
-        <label for="pf-nights">Nights booked per year <span class="pf-calc__hint" id="pf-occ">≈ 50% occupancy</span></label>
+        <label for="pf-nights">Nights booked per year <span class="pf-calc__hint pf-calc__hint--inline">(<span id="pf-occ">≈ 50% occupancy</span>)</span></label>
         <div class="pf-calc__input">
           <input id="pf-nights" class="has-post" type="number" inputmode="numeric" min="1" max="365" step="1" value="183" required><span class="post">nights</span></div>
         <div class="pf-calc__error" id="pf-nights-err" aria-live="polite"></div>
@@ -309,7 +310,7 @@
         <select id="pf-region"></select>
       </div>
       <div class="pf-calc__field">
-        <label for="pf-mgmt">Management fee <span class="pf-calc__hint">0% if you manage it yourself</span></label>
+        <label for="pf-mgmt">Management fee <span class="pf-calc__hint pf-calc__hint--inline">(0% if you manage it yourself)</span></label>
         <div class="pf-calc__input">
           <input id="pf-mgmt" class="has-post" type="number" inputmode="decimal" min="0" max="60" step="0.5" value="0"><span class="post">%</span></div>
         <div class="pf-calc__error" id="pf-mgmt-err" aria-live="polite"></div>
